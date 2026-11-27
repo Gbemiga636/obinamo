@@ -16,7 +16,7 @@ function expectedUser() {
 }
 
 function expectedPassword() {
-  return process.env.OBINASOM_ADMIN_PASSWORD || "obinasom";
+  return process.env.OBINASOM_ADMIN_PASSWORD || "egoseswedding2027@";
 }
 
 export function verifyAdminCredentials(username: string, password: string) {

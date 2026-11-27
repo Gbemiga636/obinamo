@@ -7,7 +7,7 @@ export async function POST(req: Request) {
     password?: string;
   } | null;
 
-  const expected = normalize(process.env.OBINASOM_SITE_PASSWORD ?? "IYKYK22");
+  const expected = normalize(process.env.OBINASOM_SITE_PASSWORD ?? "EM2027");
   const given = normalize(body?.password ?? "");
 
   // Slow down guessing a little
